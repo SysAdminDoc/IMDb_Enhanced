@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fixed the expanded description showing the same text more than once on some titles. Thanks to [arogl](https://github.com/arogl) for the fix ([#2](https://github.com/SysAdminDoc/IMDb_Enhanced/pull/2)).
+
 ## 2.22.0 (2026-09-05)
 
 ### Fixed
